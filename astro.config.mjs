@@ -11,7 +11,7 @@ import robotsTxt from "astro-robots-txt";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://abadicomm.id",
+  site: "https://wfcuuy.com",
   output: "static",
   trailingSlash: "never",
   compressHTML: true,

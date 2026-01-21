@@ -1,0 +1,68 @@
+{
+  "cafes": [
+    {
+      "id": "gubeng-001",
+      "name": "Kopi Nako",
+      "address": "Jl. Gubeng Kertajaya No. 12",
+      "district": "Gubeng",
+      "coordinates": [112.7454105, -7.2755651],
+      "image": "/images/cafes/kopi-nako.jpg",
+      "wifiSpeed": 45,
+      "powerOutlets": "plentiful",
+      "tableSize": "large",
+      "noiseLevel": "quiet",
+      "outdoorArea": "covered",
+      "priceIndex": 28000,
+      "openHour": "07:00",
+      "closeHour": "22:00"
+    },
+    {
+      "id": "gubeng-002",
+      "name": "Kopi TUKU",
+      "address": "Jl. Raya Gubeng No. 45",
+      "district": "Gubeng",
+      "coordinates": [112.74807011256298, -7.2730835399107425],
+      "image": "/images/cafes/filosofi-kopi.jpg",
+      "wifiSpeed": 35,
+      "powerOutlets": "limited",
+      "tableSize": "medium",
+      "noiseLevel": "moderate",
+      "outdoorArea": "available",
+      "priceIndex": 32000,
+      "openHour": "08:00",
+      "closeHour": "23:00"
+    },
+    {
+      "id": "gubeng-003",
+      "name": "Starbucks",
+      "address": "Jl. Dharmawangsa No. 78",
+      "district": "Gubeng",
+      "coordinates": [112.74913810248832, -7.272101678364394],
+      "image": "/images/cafes/starbucks.jpg",
+      "wifiSpeed": 100,
+      "powerOutlets": "plentiful",
+      "tableSize": "large",
+      "noiseLevel": "quiet",
+      "outdoorArea": "none",
+      "priceIndex": 35000,
+      "openHour": "06:00",
+      "closeHour": "24:00"
+    },
+    {
+      "id": "gubeng-004",
+      "name": "Cold N Brew",
+      "address": "Jalan Bali 15, Gubeng, Surabaya 60281, East Java, Indonesia",
+      "district": "Gubeng",
+      "coordinates": [112.74777588944455, -7.274515347183277],
+      "image": "/images/cafes/cold-n-brew.jpg",
+      "wifiSpeed": 25,
+      "powerOutlets": "limited",
+      "tableSize": "small",
+      "noiseLevel": "moderate",
+      "outdoorArea": "covered",
+      "priceIndex": 25000,
+      "openHour": "09:00",
+      "closeHour": "21:00"
+    }
+  ]
+}
